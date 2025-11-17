@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Uma breve história de amor🤎🐆</title>
+  <style>
+    /* -------------------- Reset e base -------------------- */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+    body{
+      font-family: cursive;
+      line-height:1.4;color:#533c3cdf;
+      /* fundo amadeirado embutido em SVG para evitar dependências externas */
+      background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='800'><defs><linearGradient id='g' x1='0' x2='0' y1='0' y2='1'><stop offset='0' stop-color='%23d7a86d'/><stop offset='1' stop-color='%23c07e3f'/></linearGradient><filter id='grain'><feTurbulence baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter></defs><rect width='100%' height='100%' fill='url(%23g)'/><g opacity='0.12' transform='scale(1.4)'><rect width='100%' height='100%' fill='none' filter='url(%23grain)'/></g><g opacity='0.06'><path d='M0 120 C150 20 350 200 500 120 C650 20 800 220 1000 120' stroke='%23624a34' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round' /></g></svg>");
+      background-size:cover;
+      padding:40px;
+    }
+
+    .container{max-width:1100px;margin:0 auto;background:rgba(255,255,255,0.88);border-radius:14px;padding:28px;box-shadow:0 10px 30px rgba(0,0,0,0.15)}
+
+    header{text-align:center;padding:18px 6px 30px}
+    h1{font-size:2.2rem;letter-spacing:0.6px}
+    p.lead{margin-top:8px;color:#baa394}
+
+    section{padding:30px 18px;border-radius:10px;margin-bottom:20px;background:linear-gradient(180deg, rgba(255,255,255,0.6), rgba(255,255,255,0.45));backdrop-filter:blur(2px)}
+
+    .flex{display:flex;gap:18px;align-items:flex-start}
+    .col{flex:1}
+
+    /* -------------------- Parte 1 - corações flutuando -------------------- */
+    .hero{position:relative;overflow:hidden;min-height:260px;border:2px solid rgba(0,0,0,0.05)}
+    .hero .slot-image{width:260px;height:180px;border-radius:10px;background:linear-gradient(180deg,#fff,#f3f0ee);box-shadow:0 8px 18px rgba(0,0,0,0.12);margin:12px auto}
+    .title-hero{font-weight:700;font-size:1.6rem;color:#6b2f2f}
+
+    .hearts{position:absolute;inset:0;pointer-events:none}
+    .heart{position:absolute;width:28px;height:28px;transform:translate(-50%,-50%) rotate(-45deg);opacity:0.95}
+    .heart:before,.heart:after{content:"";position:absolute;width:28px;height:28px;border-radius:50%;background:rgba(255,90,120,0.95)}
+    .heart:before{top:-14px}
+    .heart:after{left:14px}
+    @keyframes floatUp{0%{transform:translateY(40vh) scale(0.6) rotate(-45deg);opacity:0}30%{opacity:1}100%{transform:translateY(-10vh) scale(1) rotate(-45deg);opacity:0}}
+
+    /* -------------------- Polaroids e imagens -------------------- */
+    .polaroid{background:#fff;padding:12px;border-radius:6px;width:220px;box-shadow:0 12px 20px rgba(0,0,0,0.18);text-align:center}
+    .polaroid img{width:100%;height:150px;object-fit:cover;border-radius:4px}
+    .polaroid .cap{font-size:0.85rem;margin-top:8px;color:#4d3027}
+
+    .vertical-images{display:flex;flex-direction:column;gap:12px}
+    .vertical-images .img-slot{width:140px;height:220px;border-radius:8px;overflow:hidden;background-size:cover;background-position:center}
+
+    /* -------------------- Álbum com cartas sobrepostas -------------------- */
+    .album{position:relative;height:300px}
+    .card-photo{position:absolute;width:190px;height:130px;background:#fff;box-shadow:0 14px 26px rgba(0,0,0,0.18);border-radius:6px;overflow:hidden;border:6px solid #fff}
+    .card-photo img{width:100%;height:100%;object-fit:cover}
+
+    /* -------------------- Poema -------------------- */
+    .poem-wrap{display:flex;gap:18px;align-items:center;justify-content:center}
+    .poem{font-style:italic;font-size:1.1rem;color:#684444fa;text-align:center;padding:24px;border-radius:8px;background:linear-gradient(180deg, rgba(255,240,240,0.75), rgba(255,255,255,0.4));max-width:760px}
+    .heart-graphic{width:80px;height:80px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:transparent}
+
+    /* -------------------- Declaração -------------------- */
+    .declaration{display:flex;gap:20px;align-items:center}
+    .polaroid-large{width:240px}
+
+    /* -------------------- Responsividade -------------------- */
+    @media (max-width:920px){.flex{flex-direction:column}.vertical-images{flex-direction:row}.vertical-images .img-slot{width:48%;height:180px}.polaroid{width:100%}.album{height:260px}.declaration{flex-direction:column}}
+
+    .muted{color:#6a4f46}
+    .center{text-align:center}
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Uma breve história de amor🤎</h1>
+      
+    </header>
+
+    <!-- Parte 1 -->
+    <section class="section" id="parte1">
+      <h1></h1>
+      <div class="hearts" aria-hidden="true">
+        <div class="heart" style="left:8%;animation:floatUp 9s linear infinite; --d:9s"></div>
+        <div class="heart" style="left:22%;animation:floatUp 7s linear infinite; --d:7s; width:44px;height:44px"></div>
+        <div class="heart" style="left:40%;animation:floatUp 8.5s linear infinite"></div>
+        <div class="heart" style="left:62%;animation:floatUp 6.5s linear infinite"></div>
+        <div class="heart" style="left:80%;animation:floatUp 10s linear infinite"></div>
+      </div>
+      <div style="display:flex;justify-content:center;margin-top:18px">
+        <div class="polaroid" style="width:260px">
+          <img src="amor.jpg" alt="Espaço para foto polaroid">
+        </div>
+      </div>
+    </section>
+
+    <!-- Parte 2 -->
+    <section id="parte-2">
+      <h2>Sábio é o homem que usa o tempo como aprendizado </h2> 
+      <div style="display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start;margin-top:60px;font-size: 150px; font-family:Arial, Helvetica, sans-serif;">
+        <div style="flex:1;min-width:220px">
+          <textarea placeholder="            Elionaira, meu amorzinho, durante esses 10 meses que estamos juntos eu posso te afirmar com toda certeza que aprendi e muito sobre relacionamento. 
+            Saber que não é só sobre beijar, abraçar, estar junto, não! É saber que num relacionamento a gente aprende a ser companheiro um do outro, colocar o outro como prioridade, criar compromisso e ter responsabilidade. 
+            Eu ainda não sou perfeito, mas me esforço a cada dia pra me tornar o melhor namorado, marido, amigo, tudo pra você. Eu sei que ainda erro em alguns detalhes, coisas que pra mim podem parecer inifensivas, mas que pra vc podem ser desrespeitosas, porém saiba que só vc é capaz de preencher o vazio que existe dentro de mim.
+            Você é uma mulher incrível, cheia de luz e exacerbadamente maravilhosa. Eu tenho muita sorte de te ter ao meu lado." 
+          style="width:100%;min-height:450px;padding:20px;border-radius:8px;border:1px solid rgba(0,0,0,0.08); 
+          font-family:cursive;font-size: 22px;"></textarea>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px">
+          <div class="polaroid"><img src="amor3.jpg" alt="Foto 1"><div class="cap">.</div></div>
+          <div class="polaroid"><img src="amor13.jpg" alt="Foto 2"><div class="cap">.</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parte 3 -->
+    <style>
+      .secao {
+        display: flex;
+        align-items: flex-start;
+        gap: 20px;
+        margin: 30px 0;
+      }
+    
+      /* Coluna das imagens */
+      .coluna-imagens {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+    
+      /* Estilo de polaroid */
+      .polaroid {
+        background: #fff;
+        padding: 10px;
+        width: 180px;
+        box-shadow: 0 8px 14px rgba(0,0,0,0.3);
+        border-radius: 6px;
+      }
+    
+      .polaroid img {
+        width: 100%;
+        display: block;
+        border-radius: 4px;
+      }
+    
+      /* Texto à direita */
+      .texto {
+        flex: 1;
+        background: rgba(255,255,255,0.85);
+        padding: 20px;
+        border-radius: 10px;
+        box-shadow: 0 3px 9px rgba(116, 72, 72, 0.806);
+        font-family:cursive;
+        font-size: 18px;
+        color: #533c3cdf;
+      }
+    </style>
+    
+    <div class="secao">
+      
+      <!-- IMAGENS À ESQUERDA -->
+      <div class="coluna-imagens">
+        <div class="polaroid">
+          <img src="amor11.jpg" alt="Polaroid 1">
+        </div>
+    
+        <div class="polaroid">
+          <img src="amor14.jpg" alt="Polaroid 2">
+        </div>
+      </div>
+    
+      <!-- TEXTO À DIREITA -->
+      <div class="texto">
+        
+        <h2>À pessoa que mudou a minha vida</h2>
+        <p>
+               Amor, você me trouxe de volta a vida, eu vagava numa estrada sem fim, vivia uma vida sem sentido, sem cor e sem alegria. Me sentia como um robo perdido e sem pilha. <br>
+          Você veio no momento certo, me resgatou e me trouxe paz e esperança para um futuro melhor. <br>
+          É incrível como num piscar de olhos tudo mudou. Lembro-me de quando fui correndo pra mamãe contar que eu estava namorando (foi tão legal). <br>
+          Coração, a nossa história está sendo escrita em um livro onde não há fim. Cada detalhe, cada verso, cada capítulo, tudo está sendo cuidadosamente pincelado pelas mãos do criador. <br> 
+          Foram longos 22 anos pra eu te encontrar e eu acredito muito que não foi uma obra do acaso ou sorte do destino, e sim, mais um roteiro de Deus. <br>
+          Parece uma coisa impossível encontrar um relacionamento como o nosso, mas é possível, somos a prova disso, de que esperar vale a pena. <br>
+          Eu te amo muito. Vc torna os meus dias os mais incríveis de todos. Eu não consigo mais me imaginar sem vc. Vc me completa, me faz feliz, me dá confiança. Vc é tudo o que eu sempre sonhei. <br>
+        </p>
+      </div>
+    
+    </div>
+    
+    
+
+    <!-- Parte 4 -->
+    <section id="parte-4">
+      <h2>Minha rainha 👑</h2>
+      <div class="flex" style="margin-top:14px;align-items:flex-start; ">
+        <!-- Texto à esquerda -->
+        <div class="col">
+          <textarea placeholder="           Você é a estrela que ilumina os meus passos e guia meus pensamentos. Sempre que te vejo eu fico mais apaixonado ainda. Meu amor, você é maravilhosa, é linda, sou seu fã Nº1, sou amarradão em você.
+          Eu conto os minutos pra chegar a hora de te ver de novo, de poder ficar agarradinho com vc, de cheirar seu pescoço e acariciar teus cachos.
+          Você merece tudo o que está vivendo agora, vc é guerreira, determinada e nunca se deixou ser abalada. Vc é forte e corajosa. Eu tenho muito orgulho de vc.  " style="width:100%;min-height:280px;padding:12px;border-radius:8px;border:1px solid rgba(0, 0, 0, 0.08); font-size: 20px; font-family: cursive"></textarea>
+        </div>
+        <!-- Imagem ao lado direito do texto -->
+        <div style="width:260px">
+          <div class="polaroid"><img src="amor1.webp" alt="Foto"><div class="cap"></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Parte 5 - álbum com 6 fotos sobrepostas -->
+    <section id="parte-5">
+      <h2>✨💫✨</h2>
+      <div class="album" style="margin-top:18px">
+        <!-- cartas sobrepostas: posição e rotação definida via inline styles para controle rápido -->
+        <div class="card-photo" style="left:8px;top:28px;transform:rotate(-12deg)"><img src="amor12.webp"></div>
+        <div class="card-photo" style="left:110px;top:8px;transform:rotate(8deg)"><img src="amor10.jpg"></div>
+        <div class="card-photo" style="left:220px;top:44px;transform:rotate(-6deg)"><img src="amor9.jpg"></div>
+        <div class="card-photo" style="left:330px;top:18px;transform:rotate(10deg)"><img src="amor8.jpg"></div>
+        <div class="card-photo" style="left:440px;top:46px;transform:rotate(-8deg)"><img src="amor7.jpg"></div>
+        <div class="card-photo" style="left:560px;top:12px;transform:rotate(6deg)"><img src="amor6.jpg"></div>
+      </div>
+    </section>
+
+    <!-- Parte 6 - poema romantico com imagem de coração -->
+    <section id="parte-6">
+      <h2>🌠 Elionaira, Meu Universo</h2>
+      <div class="poem-wrap" style="margin-top:12px">
+        <div class="heart-graphic" aria-hidden="true">
+          <!-- pequeno SVG de coração -->
+          <svg width="80" height="80" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M12 21s-7-4.35-9-7.2C-0.1 9.8 4 4 7.5 6.5 9.2 7.9 12 11 12 11s2.8-3.1 4.5-4.5C20 4 24.1 9.8 21 13.8 19 16.65 12 21 12 21z" fill="#ff6b81"/>
+          </svg>
+        </div>
+        <div class="poem"> 
+          "Elionaira do meu coração, 
+          teu nome é constelação que
+          brilha em mim como estrela-guia.
+          Em teus olhos nasce a imensidão
+          onde o amor encontra a paixão.
+          
+          Tua voz é o som do infinito,
+          um canto suave que o tempo não leva.
+          Teu toque é sonho bendito
+          que o coração logo fica rendido.
+          
+          Nos cosmos, teu sorriso é luar
+          que beija o céu e o faz suspirar. 
+          Teu abraço é o cometa a passar,
+          trazendo o fogo e o verbo amar.
+          
+          E se o destino for uma noite escura, 
+          És tu, Elionaira, minha luz pura.
+          Mesmo entre mil galáxias a vagar,
+          é em ti que eu sempre quero estar. 
+          Obrigado por sempre me amar ❤"
+        </div>
+      </div>
+    </section>
+
+    <!-- Parte 7 - declaração romântica com polaroid -->
+    <section id="parte-7">
+      <h2>Declaração</h2>
+      <div class="declaration" style="margin-top:14px">
+        <div class="polaroid polaroid-large"><img src="amor15.jpg" alt="Polaroid"><div class="cap">Humm</div></div>
+        <div style="flex:1">
+          <textarea placeholder="Meu amor,
+
+Eu te escrevo estas palavras porque o meu coração, teimoso como sempre, insiste em transbordar cada vez que pensa em você. E ele pensa tanto… pensa em você ao acordar, ao dormir, nos silêncios, nos detalhes, nos gestos simples que só nós entendemos.
+Você é aquele tipo raro de pessoa que não apenas passa pela vida da gente, você transforma, ilumina, acalma e acelera tudo ao mesmo tempo. Desde que você chegou, meus dias ficaram mais leves e minhas noites mais bonitas. Meu riso ficou mais fácil, meus medos ficaram menores, e os meu sonhos agora têm o seu nome em cada canto deles.
+Eu amo o jeito que você fala, o jeito que olha, o jeito que toca a minha alma sem nem perceber. Amo as suas manias, as suas imperfeições, o seu sorriso que semeia paz no meu peito. E amo, principalmente, o que me tornei ao seu lado — alguém melhor, mais sensível, mais vivo.
+Que você saiba, hoje, amanhã e sempre, que o meu amor por você não conhece atalhos, não tem pausas, e não entende de fim. Ele é grande, profundo, inteiro. Ele é seu.
+Eu te amo com tudo o que sou, com tudo o que sinto, e com tudo o que ainda serei.
+Sempre seu. 💘" style="width:100%;min-height:620px;padding:12px;border-radius:8px;border:1px solid rgba(0,0,0,0.08); font-family: cursive; font-size: 20px;"></textarea>
+        </div>
+      </div>
+    </section>
+
+    <footer class="center muted" style="padding:12px 0 6px;font-size:30px">A vida é mais simples ao seu lado, Elionaira.</footer>
+  </div>
+
+  <script>
+    // Gera corações flutuantes na parte 1 (mantém comportamento anterior)
+    (function(){
+      const root = document.getElementById('hearts-root');
+      if(!root) return;
+      const n = 26;
+      for(let i=0;i<n;i++){
+        const h = document.createElement('div');
+        h.className='heart';
+        const left = Math.random()*100;
+        const size = 12 + Math.random()*36;
+        h.style.left = left + '%';
+        h.style.top = (60 + Math.random()*40) + '%';
+        h.style.width = size+'px';
+        h.style.height = size+'px';
+        h.style.animation = `floatUp ${6 + Math.random()*6}s linear ${-Math.random()*6}s infinite`;
+        h.style.opacity = 0.9 - Math.random()*0.5;
+        root.appendChild(h);
+      }
+    })();
+
+    // Observação: para substituir imagens, edite os atributos src nas tags <img> ou background-image inline.
+  </script>
+</body>
+</html>
